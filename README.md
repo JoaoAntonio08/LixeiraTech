@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌱 Lixeira Tech
+# Lixeira Tech
 
 **Plataforma de conscientização e coleta de lixo eletrônico**
 
@@ -10,18 +10,18 @@ Transformando o descarte correto de eletrônicos em impacto ambiental visível, 
 
 ---
 
-## 📖 Sobre o projeto
+## Sobre o projeto
 
 O **Lixeira Tech** nasceu como um projeto acadêmico com um objetivo simples e urgente: tornar
-visível um problema que hoje passa despercebido — o acúmulo de lixo eletrônico. Diferente do
+visível um problema que hoje passa despercebido - o acúmulo de lixo eletrônico. Diferente do
 lixo comum, o e-lixo não fica "à vista"; ele se acumula em gavetas, depósitos e aterros sem que
 ninguém realmente veja a escala do problema.
 
 A plataforma conecta pessoas em um sistema de descarte responsável, onde cada
-depósito registrado é convertido em **impacto ambiental pessoal e coletivo** — kg de e-lixo desviado, CO₂
-evitado, árvores equivalentes preservadas — e não apenas em pontos abstratos de gamificação.
+depósito registrado é convertido em **impacto ambiental pessoal e coletivo** - kg de e-lixo desviado, CO₂
+evitado, árvores equivalentes preservadas - e não apenas em pontos abstratos de gamificação.
 
-## ✨ Funcionalidades
+## Funcionalidades
 
 ### Landing institucional
 - Hero em **3D** (React Three Fiber) com transição objeto eletrônico → elemento orgânico
@@ -29,12 +29,12 @@ evitado, árvores equivalentes preservadas — e não apenas em pontos abstratos
 - Estética *thin line art* animada, paleta eco-tech dark + verde elétrico
 
 ### Sistema principal (área logada)
-- **Dashboard pessoal** — impacto em kg/CO₂/árvores e histórico de depósitos
-- **Registrar depósito** — fluxo simples de descarte com feedback imediato de impacto
-- **Ranking da comunidade** — pódio de impacto real entre usuários
-- **Painel admin** — aprovação/rejeição de depósitos, gestão de usuários e estatísticas globais
-- **Quiosque para tablet** — simulação do fluxo da lixeira física: identificação por código pessoal, escolha do resíduo, pesagem e abertura da porta
-- **Gestão de lixeiras** — capacidade, estado online/manutenção, alertas, coleta simulada e mapa operacional das unidades
+- **Dashboard pessoal** - impacto em kg/CO₂/árvores e histórico de depósitos
+- **Registrar depósito** - fluxo simples de descarte com feedback imediato de impacto
+- **Ranking da comunidade** - pódio de impacto real entre usuários
+- **Painel admin** - aprovação/rejeição de depósitos, gestão de usuários e estatísticas globais
+- **Quiosque para tablet** - simulação do fluxo da lixeira física: identificação por código pessoal, escolha do resíduo, pesagem e abertura da porta
+- **Gestão de lixeiras** - capacidade, estado online/manutenção, alertas, coleta simulada e mapa operacional das unidades
 
 ### Demonstração sem hardware
 
@@ -44,13 +44,13 @@ código, balança e porta da lixeira; os depósitos passam a ficar associados à
 atualizam a capacidade exibida no painel administrativo.
 
 ### Educação ambiental
-- 🌎 **Panorama Mundial** — mapa-múndi interativo com dados de geração de e-lixo por país, comparando com o Brasil e a média mundial
-- 🖥️ **Museu Digital** — galeria de 10 equipamentos icônicos (Walkman, Nokia 3310, CRT, Game Boy...) com curiosidades, materiais e forma correta de descarte
-- 🌳 **Árvore da Sustentabilidade** — evolui em 5 estágios (semente → floresta) conforme o impacto acumulado do usuário
-- 🏅 **Conquistas Ambientais** — badges desbloqueadas por marcos de uso e impacto
-- 🤖 **Assistente Inteligente** — chat flutuante que tira dúvidas sobre descarte de eletrônicos, pilhas e baterias
+- **Panorama Mundial** - mapa-múndi interativo com dados de geração de e-lixo por país, comparando com o Brasil e a média mundial
+- **Museu Digital** - galeria de 10 equipamentos icônicos (Walkman, Nokia 3310, CRT, Game Boy...) com curiosidades, materiais e forma correta de descarte
+- **Árvore da Sustentabilidade** - evolui em 5 estágios (semente → floresta) conforme o impacto acumulado do usuário
+- **Conquistas Ambientais** - badges desbloqueadas por marcos de uso e impacto
+- **Assistente Inteligente** - chat flutuante que tira dúvidas sobre descarte de eletrônicos, pilhas e baterias
 
-## 🛠️ Stack técnica
+## Stack técnica
 
 | Camada | Tecnologias |
 |---|---|
@@ -61,7 +61,7 @@ atualizam a capacidade exibida no painel administrativo.
 | Persistência | PostgreSQL, com esquema SQL e script de migração dos dados legados |
 | IA | Proxy para [OpenRouter](https://openrouter.ai) (modelos gratuitos), com fallback local caso a chave não esteja configurada |
 
-## 🚀 Rodando o projeto localmente
+## Rodando o projeto localmente
 
 ### Pré-requisitos
 - Node.js 20.6 ou superior
@@ -103,13 +103,9 @@ O servidor sobe em `http://localhost:3001`, cria as tabelas necessárias automat
 PostgreSQL para todos os cadastros, depósitos, aprovações e rankings. A senha de admin do dia
 aparece no console ao iniciar o servidor.
 
-**Opcional — Assistente com IA de verdade:**
+**Opcional - Assistente com IA de verdade:**
 
-```bash
-cp server/.env.example server/.env
-```
-
-Preencha `OPENROUTER_API_KEY` com uma chave gratuita de [openrouter.ai/keys](https://openrouter.ai/keys).
+Preencha também `OPENROUTER_API_KEY` no mesmo `server/.env` com uma chave gratuita de [openrouter.ai/keys](https://openrouter.ai/keys).
 Sem essa chave, o assistente continua funcional, respondendo com um conjunto de respostas locais
 por palavra-chave.
 
@@ -123,10 +119,10 @@ npm run dev
 
 Acesse `http://localhost:5173`.
 
-## 📁 Estrutura do projeto
+## Estrutura do projeto
 
 ```
-LixeiraTech-main/
+LixeiraTech/
 ├── frontend/               # React + Vite
 │   └── src/
 │       ├── components/     # UI, mapa, museu, árvore, conquistas, assistente
@@ -140,13 +136,13 @@ LixeiraTech-main/
     └── index.js             # Rotas da API
 ```
 
-## ⚠️ Nota sobre os dados do Panorama Mundial
+## Nota sobre os dados do Panorama Mundial
 
 Os números de geração de e-lixo por país são **estimativas plausíveis para fins educativos**,
 não valores oficiais linha a linha. Antes de usar em uma apresentação/defesa acadêmica, vale
 substituir pelos números da edição mais recente do *Global E-waste Monitor* (UNITAR/ITU/UNU) e
 citar a fonte.
 
-## 📄 Licença
+## Licença
 
-Projeto acadêmico — livre para estudo, adaptação e uso educacional.
+Projeto acadêmico distribuído sob a licença MIT. Veja o arquivo [LICENSE](LICENSE).
